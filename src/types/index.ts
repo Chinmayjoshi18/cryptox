@@ -48,6 +48,7 @@ export interface Order {
 }
 
 export interface Position {
+  id?: string;
   symbol: string;
   side: 'long' | 'short';
   amount: number;
@@ -71,6 +72,25 @@ export interface Balance {
 }
 
 export interface ChartData {
+  time: number;
+  open: number;
+  high: number;
+  low: number;
+  close: number;
+  volume: number;
+}
+
+export interface CryptoPrice {
+  symbol: string;
+  price: number;
+  change24h: number;
+  high24h: number;
+  low24h: number;
+  volume24h: number;
+  lastUpdate: number;
+}
+
+export interface CandleData {
   time: number;
   open: number;
   high: number;
